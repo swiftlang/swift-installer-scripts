@@ -355,6 +355,30 @@
     <?endif?>
 
     <?if $(IncludeARM64) = "True"?>
+      <ComponentGroup Id="lib_FoundationSystem.arm64" Directory="SDK_usr_lib_swift_static_android_arm64">
+        <File DiskId="2" Source="$(SDKRoot)\usr\lib\swift_static\android\aarch64\lib_FoundationSystem.a" />
+      </ComponentGroup>
+    <?endif?>
+
+    <?if $(IncludeARM) = "True"?>
+      <ComponentGroup Id="lib_FoundationSystem.arm" Directory="SDK_usr_lib_swift_static_android_arm">
+        <File DiskId="3" Source="$(SDKRoot)\usr\lib\swift_static\android\armv7\lib_FoundationSystem.a" />
+      </ComponentGroup>
+    <?endif?>
+
+    <?if $(IncludeX64) = "True"?>
+      <ComponentGroup Id="lib_FoundationSystem.x64" Directory="SDK_usr_lib_swift_static_android_x64">
+        <File DiskId="4" Source="$(SDKRoot)\usr\lib\swift_static\android\x86_64\lib_FoundationSystem.a" />
+      </ComponentGroup>
+    <?endif?>
+
+    <?if $(IncludeX86) = "True"?>
+      <ComponentGroup Id="lib_FoundationSystem.x86" Directory="SDK_usr_lib_swift_static_android_x86">
+        <File DiskId="5" Source="$(SDKRoot)\usr\lib\swift_static\android\i686\lib_FoundationSystem.a" />
+      </ComponentGroup>
+    <?endif?>
+
+    <?if $(IncludeARM64) = "True"?>
       <ComponentGroup Id="BlocksRuntime.arm64" Directory="SDK_usr_lib_swift_android_arm64">
         <File DiskId="2" Source="$(SDKRoot)\usr\lib\swift\android\aarch64\libBlocksRuntime.so" />
       </ComponentGroup>

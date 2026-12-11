@@ -65,6 +65,7 @@
     <Library Include="libxml2" Shared="false" />
     <Library Include="zlib" Shared="false" />
     <Library Include="_FoundationCShims" Shared="false" />
+    <Library Include="_FoundationSystem" Shared="false" />
     <Library Include="_FoundationInternationalizationData" Shared="false" />
 
     <Module Include="XCTest" Group="DeveloperTools" />
